@@ -16,8 +16,8 @@ export default function Pricing({ onSelect }) {
               <h3 className="text-xl font-semibold">{p.name}</h3>
               <p className="my-4 text-5xl font-extrabold"><span className="grad-text">₹{p.price}</span></p>
               <ul className="mb-8 flex-1 space-y-3 text-muted">
-                {p.items.map((i) => <li key={i} className="flex gap-2"><span className="text-brand2">✓</span>{i}</li>)}
-                {p.no?.map((i) => <li key={i} className="flex gap-2 text-muted"><span className="text-red-500">✕</span>{i}</li>)}
+                {p.items.map((i) => <li key={i} className="flex items-start gap-2"><i className="fa-solid fa-circle-check mt-1 shrink-0 text-brand2" aria-hidden="true" /><span>{i}</span></li>)}
+                {p.no?.map((i) => <li key={i} className="flex items-start gap-2 text-muted"><i className="fa-solid fa-circle-xmark mt-1 shrink-0 text-red-500" aria-hidden="true" /><span>{i}</span></li>)}
               </ul>
               <a href="#contact" onClick={() => onSelect(p.name)} className={p.featured ? 'btn-grad' : 'btn-ghost'}>{p.cta}</a>
             </article>

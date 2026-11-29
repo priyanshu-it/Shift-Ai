@@ -1,11 +1,11 @@
-import { EMAIL, PHONE, ADDRESS, SOCIALS } from '../config'
+import { EMAIL, PHONE, ADDRESS, SOCIALS, WEBSITE } from '../config'
 export default function Footer() {
   return (
     <footer className="border-t border-line bg-surface px-5 pt-14 pb-6">
-      <div className="mx-auto grid max-w-6xl gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto grid max-w-6xl gap-10 sm:grid-cols-2 lg:grid-cols-3">
         <div>
           <p className="flex items-center gap-2 text-xl font-bold"><span className="grid h-9 w-9 place-items-center rounded-xl grad-bg">S</span> Shift AI</p>
-          <p className="mt-3 text-sm text-muted">AI chatbot development, WhatsApp integration and custom automation for growing businesses.</p>
+          <p className="mt-3 text-sm text-muted">AI chatbot development, WhatsApp integration and custom automation for growing businesses, startups and enterprises.</p>
         </div>
         <div>
           <h4 className="mb-3 font-semibold">Quick Links</h4>
@@ -15,7 +15,9 @@ export default function Footer() {
         </div>
         <div>
           <h4 className="mb-3 font-semibold">Contact</h4>
-          <p className="text-sm text-muted">Email id: {EMAIL}
+          <p className="text-sm text-muted">
+            Website: <a href={WEBSITE} target="_blank" rel="noreferrer" className="hover:text-brand">{WEBSITE}</a>
+            <br />Email id: {EMAIL}
             <br />Phone: {PHONE}
             <br />Address: {ADDRESS}
           </p>

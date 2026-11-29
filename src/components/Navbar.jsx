@@ -47,7 +47,7 @@ export default function Navbar() {
           </nav>
           <button aria-label="Toggle menu" aria-expanded={open} onClick={() => setOpen(!open)}
             className="grid h-11 w-11 place-items-center rounded-xl border border-line text-xl md:hidden">
-            {open ? '✕' : '☰'}
+            <i className={`fa-solid ${open ? 'fa-xmark' : 'fa-bars'}`} aria-hidden="true" />
           </button>
         </div>
         <div className={`grid transition-all duration-300 md:hidden ${open ? 'grid-rows-[1fr]' : 'grid-rows-[0fr]'}`}>
