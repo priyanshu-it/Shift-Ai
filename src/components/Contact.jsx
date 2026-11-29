@@ -100,7 +100,7 @@ export default function Contact({ plan }) {
       <div className="mx-auto max-w-6xl">
         <SectionTitle title="Let's Build Your AI Solution" text="Tell us about your business and we'll reply within 24 hours." />
         <div className="grid gap-8 lg:grid-cols-1">
-          <div className="w-full rounded-[32px] bg-gradient-to-r from-[#5545f5] to-[#392bd5] px-8 py-12 lg:px-12">
+          <div className="w-full rounded-[20px] bg-gradient-to-r from-[#5545f5] to-[#392bd5] px-8 py-12 lg:px-12">
             <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
               <h2 className="text-xl font-bold text-white">
                 Ready to shift to AI?
@@ -114,10 +114,14 @@ export default function Contact({ plan }) {
                 <p className="text-white/90">{FEEDBACK}</p>
               </div>
 
-              <a href={waLink()} target="_blank" rel="noreferrer"
-                className="rounded-xl bg-[#20d36b] px-6 py-4 text-base font-medium text-black"
+              <a href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="Contact us on WhatsApp"
+                className="group inline-flex items-center justify-center
+                  w-16 h-16 rounded-full bg-[#25D366] text-white
+                  hover:bg-[#1ebe5d] hover:scale-110
+                  hover:shadow-[0_0_20px_#25D366]
+                  transition-all duration-300 ease-in-out"
               >
-                💬 Chat on WhatsApp
+                <i className="fa-brands fa-whatsapp text-4xl group-hover:hidden" aria-hidden="true" />
               </a>
             </div>
           </div>
@@ -134,7 +138,11 @@ export default function Contact({ plan }) {
             <ContactField name="phone" label="Phone" type="tel" maxLength={30} value={form.phone} error={errors.phone} onChange={change} />
             <ContactField name="message" label="Message" area maxLength={5000} value={form.message} error={errors.message} onChange={change} />
             <button className="btn-grad w-full disabled:cursor-wait disabled:opacity-60" type="submit" disabled={isSubmitting}>
-              {isSubmitting ? 'Sending…' : 'Send message'}
+              {isSubmitting ? (
+                <><i className="fa-solid fa-spinner fa-spin" aria-hidden="true" />Sending...</>
+              ) : (
+                <><i className="fa-solid fa-paper-plane" aria-hidden="true" />Send message</>
+              )}
             </button>
             {feedback && (
               <p

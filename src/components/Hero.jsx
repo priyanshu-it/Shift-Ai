@@ -7,17 +7,19 @@ export default function Hero() {
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 md:grid-cols-2">
         <div>
           <h1 className="text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">
-            Transform Your Business with <span className="grad-text">AI-Powered Chatbots</span>
+            Transform Your Business with <span className="grad-text"><br /> AI-Powered Chatbots</span>
           </h1>
           <p className="mt-5 max-w-xl text-lg text-muted">
             Automate customer conversations, integrate WhatsApp, and grow your business with intelligent AI chatbot solutions.
           </p>
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <a href="#contact" className="btn-grad">Get Started</a>
-            <a href="#pricing" className="btn-ghost">View Pricing</a>
+            <a href="#contact" className="btn-grad"><i className="fa-solid fa-arrow-right" aria-hidden="true" />Get Started</a>
+            <a href="#pricing" className="btn-ghost"><i className="fa-solid fa-tag" aria-hidden="true" />View Pricing</a>
           </div>
         </div>
-        <ChatDemo />
+        <div className="sm:display-none hidden md:block">
+          <ChatDemo />
+        </div>
       </div>
     </section>
   )

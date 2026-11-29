@@ -4,6 +4,7 @@ export const EMAIL = 'hirdeshhkumar2005@gmail.com'
 export const PHONE = '+91 6397458796'
 export const ADDRESS = 'Noida, Uttar Pradesh, India'
 export const FEEDBACK = '2.6/5 based on 1+ reviews'
+export const WEBSITE = 'https://shift-ai-1st.vercel.app'
 export const SOCIALS = [
   { name: 'Instagram', short: 'IG', icon: 'fa-instagram', url: 'https://instagram.com/priyanshu0391' },
   { name: 'LinkedIn', short: 'in', icon: 'fa-linkedin-in', url: 'https://linkedin.com/priyanshu-in' },
